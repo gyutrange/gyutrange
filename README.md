@@ -53,6 +53,7 @@ Hi, I'm 진규정 (Gyujeong Jin, @G1uN4sh). I'm a security researcher focusing o
 ---
 
 ### 🏆 Awards
+- **국가암호공모전 특별상** - (2026.11)
 - **WISA Best Poster Award in COSS** - (2026.8)
 - **부채널정보분석경진대회 777사령관상** - (2026.7)
 - **한국전자파학회 동계종합학술대회 우수논문상** - (2026.2)
@@ -87,9 +88,11 @@ Hi, I'm 진규정 (Gyujeong Jin, @G1uN4sh). I'm a security researcher focusing o
 
 ### 💼 Experiences
 - **DEFCON'34 Finalist @Jinddabi's**
+- **CVDVDP 우수신고자 초청** - 국가정보원
 - **2025 Student President, Dept. of Cybersecurity** - Kangwon National University
 - **KNU CoSP Lab** (2024 ~)
 - **사이음** - 한국사회복지협의회(SSN) (2025.4 ~)
+
 
 ---
 
